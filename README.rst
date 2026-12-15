@@ -4,7 +4,7 @@
 
 |pypi| |pyversion| |license| |aur| |contributors| |downloads|
 
-.. |pypi| image:: https://img.shields.io/pypi/v/instaloader.svg
+.. |pypi| image:: .
    :alt: Instaloader PyPI Project Page
    :target: https://pypi.org/project/instaloader/
 
