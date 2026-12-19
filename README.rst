@@ -171,4 +171,4 @@ subsidiaries. This is an independent and unofficial project. Use at your own ris
 
 Instaloader is licensed under an MIT license. Refer to ``LICENSE`` file for more information.
 
-.. disclaimer-end
+.. disclaimer-end.
